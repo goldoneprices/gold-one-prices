@@ -1,0 +1,210 @@
+# Gold One
+> تاريخ البناء: 2026-12-29
+> موقع مصري لأسعار الذهب والفضة بالجنيه المصري، محسوبة من سعر الأونصة العالمي × سعر الدولار.
+
+## الصفحات
+### الأسعار
+- [الرئيسية](https://gold1-public.pages.dev/) — كل العيارات في صفحة واحدة، ومعاها سعر الأونصة وسعر الدولار اللي الحساب مبني عليهم.
+- [سعر جرام الذهب عيار 24](https://gold1-public.pages.dev/gold-24) — أعلى نقاء، وبيتقال عليه ذهب «كسر» أو سبائك.
+- [سعر جرام الذهب عيار 22](https://gold1-public.pages.dev/gold-22) — شائع في الخليج وأقل انتشارًا في مصر.
+- [سعر جرام الذهب عيار 21](https://gold1-public.pages.dev/gold-21) — العيار الأكثر تداولًا في مصر للشبكة والهدايا.
+- [سعر جرام الذهب عيار 18](https://gold1-public.pages.dev/gold-18) — أخف سعرًا وأصلب، ومناسب للاستخدام اليومي.
+- [سعر جرام الذهب عيار 14](https://gold1-public.pages.dev/gold-14) — نقاء أقل وسعر أقل، وبيستخدم في المشغولات الخفيفة.
+- [سعر جرام الذهب عيار 10](https://gold1-public.pages.dev/gold-10) — أقل العيارات نقاءً المتداولة.
+- [جنيه الذهب](https://gold1-public.pages.dev/gold-pound) — جنيه الذهب: وزنه 8 جرام من عيار 21، وسعره محسوب من سعر جرام عيار 21.
+- [سبيكة الذهب](https://gold1-public.pages.dev/gold-bar) — سعر جرام عيار 24 لكل وزن من أوزان السبائك، مع علاوة السبيكة.
+
+### الفضة
+- [سعر الفضة](https://gold1-public.pages.dev/silver) — سعر جرام الفضة لكل نقاء، محسوب من سعر أونصة الفضة العالمي وسعر الدولار.
+- [فضة 999](https://gold1-public.pages.dev/silver-999) — الفضة النقية، بتتستخدم في السبائك والاستثمار.
+- [فضة 925](https://gold1-public.pages.dev/silver-925) — الفضة الاسترليني، الأشهر في المشغولات والحلي.
+- [فضة 900](https://gold1-public.pages.dev/silver-900) — فضة العملات والقطع القديمة.
+
+### الدول
+- [الأسعار في الدول](https://gold1-public.pages.dev/world) — سعر جرام الذهب عيار 24 في 15 دولة بعملتها المحلية، مع سعر الصرف المستخدم في الحساب.
+- [مصر (Egypt)](https://gold1-public.pages.dev/en/eg) — سعر جرام الذهب عيار 24 في مصر بالـEGP — النسخة الإنجليزية.
+- [السعودية (Saudi Arabia)](https://gold1-public.pages.dev/en/sa) — سعر جرام الذهب عيار 24 في السعودية بالـSAR — النسخة الإنجليزية.
+- [الإمارات (United Arab Emirates)](https://gold1-public.pages.dev/en/ae) — سعر جرام الذهب عيار 24 في الإمارات بالـAED — النسخة الإنجليزية.
+- [الكويت (Kuwait)](https://gold1-public.pages.dev/en/kw) — سعر جرام الذهب عيار 24 في الكويت بالـKWD — النسخة الإنجليزية.
+- [قطر (Qatar)](https://gold1-public.pages.dev/en/qa) — سعر جرام الذهب عيار 24 في قطر بالـQAR — النسخة الإنجليزية.
+- [البحرين (Bahrain)](https://gold1-public.pages.dev/en/bh) — سعر جرام الذهب عيار 24 في البحرين بالـBHD — النسخة الإنجليزية.
+- [عُمان (Oman)](https://gold1-public.pages.dev/en/om) — سعر جرام الذهب عيار 24 في عُمان بالـOMR — النسخة الإنجليزية.
+- [الأردن (Jordan)](https://gold1-public.pages.dev/en/jo) — سعر جرام الذهب عيار 24 في الأردن بالـJOD — النسخة الإنجليزية.
+- [العراق (Iraq)](https://gold1-public.pages.dev/en/iq) — سعر جرام الذهب عيار 24 في العراق بالـIQD — النسخة الإنجليزية.
+- [السودان (Sudan)](https://gold1-public.pages.dev/en/sd) — سعر جرام الذهب عيار 24 في السودان بالـSDG — النسخة الإنجليزية.
+- [ليبيا (Libya)](https://gold1-public.pages.dev/en/ly) — سعر جرام الذهب عيار 24 في ليبيا بالـLYD — النسخة الإنجليزية.
+- [تونس (Tunisia)](https://gold1-public.pages.dev/en/tn) — سعر جرام الذهب عيار 24 في تونس بالـTND — النسخة الإنجليزية.
+- [الجزائر (Algeria)](https://gold1-public.pages.dev/en/dz) — سعر جرام الذهب عيار 24 في الجزائر بالـDZD — النسخة الإنجليزية.
+- [المغرب (Morocco)](https://gold1-public.pages.dev/en/ma) — سعر جرام الذهب عيار 24 في المغرب بالـMAD — النسخة الإنجليزية.
+- [لبنان (Lebanon)](https://gold1-public.pages.dev/en/lb) — سعر جرام الذهب عيار 24 في لبنان بالـLBP — النسخة الإنجليزية.
+
+### الأدوات والأدلة
+- [افحص سعر المحل](https://gold1-public.pages.dev/check) — حاسبة تفكك فاتورة المحل: سعر المعدن، المصنعية، والإجمالي.
+- [مقارنة محلين](https://gold1-public.pages.dev/compare) — مقارنة عرضين لنفس القطعة: مين أرخص وبكام.
+- [حاسبة الألماس](https://gold1-public.pages.dev/diamond) — مؤشر الألماسة من الوزن واللون والوضوح والقطع، وسعر القيراط من عرض التاجر.
+- [رادار السعر](https://gold1-public.pages.dev/radar) — تنبيه على جهازك لما السعر يوصل لرقم تحدده إنت.
+- [أرشيف الأسعار](https://gold1-public.pages.dev/archive) — سجل يومي للأسعار، ونوع كل تسجيل: إغلاق اليوم ولا قراءة قبله.
+- [أسئلة اليوم](https://gold1-public.pages.dev/daily-brief) — تلات أسئلة يومية عن سوق الذهب والفضة، كل إجابة محسوبة من نفس المدخلات.
+- [أدلة الذهب](https://gold1-public.pages.dev/guides) — أدلة قصيرة عن العيارات والمصنعية والفرق بين سعر الشراء والبيع.
+- [الفرق بين عيارات الذهب (24 و22 و21 و18 و14)](https://gold1-public.pages.dev/guides/karat-difference) — إيه معنى العيار، وإزاي النقاء بيغيّر السعر، وليه عيار 21 هو الأشهر في مصر.
+- [المصنعية: إيه هي وإزاي بتتحسب](https://gold1-public.pages.dev/guides/making-charge) — المصنعية مش جزء من سعر الذهب، وبتتحدد لكل محل على حدة. إزاي تسأل عنها وتقارن.
+- [سعر الشراء مقابل سعر البيع](https://gold1-public.pages.dev/guides/buy-vs-sell) — ليه سعر ما تشتري بيه أعلى من سعر ما تبيع بيه، وإيه اللي بيدخل في الفرق.
+- [الجنيه الذهب: وزنه وعياره وسعره](https://gold1-public.pages.dev/guides/gold-pound) — الجنيه الذهب = 8 جرام عيار 21، وسعره بيتحسب من سعر الجرام نفسه. الصفحة بتشرح وزنه وعياره وسعره النهاردة بالجنيه المصري.
+- [إزاي سعر الذهب في مصر بيتحدد](https://gold1-public.pages.dev/guides/how-price-set) — من الأونصة بالدولار، لسعر الدولار، لسعر الجرام بالجنيه، بالمعادلة كاملة.
+
+### عن الموقع
+- [المحافظات](https://gold1-public.pages.dev/governorates) — سعر الذهب في محافظات مصر، كل محافظة بصفحتها.
+- [طريقة الحساب](https://gold1-public.pages.dev/methodology) — المعادلة كاملة، والمصادر، واللي بنقيسه واللي مش بنقيسه.
+- [أسئلة شائعة](https://gold1-public.pages.dev/faq) — أجوبة سريعة عن العيارات والمصنعية وسعر الشراء والبيع.
+- [الأرقام دي جاية منين](https://gold1-public.pages.dev/policy/numbers) — مصادر كل رقم في الفيد، وقاعدة التقادم، وحقول الـAPI.
+- [كل الصفحات](https://gold1-public.pages.dev/all) — قايمة كاملة بكل صفحات الموقع في مكان واحد.
+- [عن Gold One](https://gold1-public.pages.dev/about) — مين إحنا وإزاي بنحسب، ومن غير تسجيل.
+- [أعلن معنا](https://gold1-public.pages.dev/advertise) — مساحات إعلانية لمحلات الدهب، ومكان ظهور الإعلان.
+- [الخصوصية](https://gold1-public.pages.dev/privacy) — إيه البيانات التقنية اللي بتتسجل، وإيه اللي مش بيتسجل.
+- [الشروط](https://gold1-public.pages.dev/terms) — طبيعة الأرقام المعروضة وحدود المسئولية.
+- [سجل التغييرات](https://gold1-public.pages.dev/changelog) — كل تغيير ملموس على الموقع بتاريخه.
+
+### الأسعار اليومية
+- [سعر الذهب في 2026-12-22](https://gold1-public.pages.dev/daily/2026-12-22) — صفحة يوم واحد بعينه: الأرقام المسجّلة لليوم ده، أو اللقطة الحيّة لو اليوم لسه ما اتقفلش.
+- [سعر الذهب في 2026-12-24](https://gold1-public.pages.dev/daily/2026-12-24) — صفحة يوم واحد بعينه: الأرقام المسجّلة لليوم ده، أو اللقطة الحيّة لو اليوم لسه ما اتقفلش.
+- [سعر الذهب في 2026-12-25](https://gold1-public.pages.dev/daily/2026-12-25) — صفحة يوم واحد بعينه: الأرقام المسجّلة لليوم ده، أو اللقطة الحيّة لو اليوم لسه ما اتقفلش.
+- [سعر الذهب في 2026-12-26](https://gold1-public.pages.dev/daily/2026-12-26) — صفحة يوم واحد بعينه: الأرقام المسجّلة لليوم ده، أو اللقطة الحيّة لو اليوم لسه ما اتقفلش.
+- [سعر الذهب في 2026-12-27](https://gold1-public.pages.dev/daily/2026-12-27) — صفحة يوم واحد بعينه: الأرقام المسجّلة لليوم ده، أو اللقطة الحيّة لو اليوم لسه ما اتقفلش.
+- [أرشيف الأسعار](https://gold1-public.pages.dev/archive) — كل الأيام المسجّلة في صفحة واحدة.
+
+## الأرقام
+- الأرقام مش في الملف ده عن قصد: أي رقم ثابت هنا بيبقى قديم. الفيد الحيّ: https://gold1-public.pages.dev/api/prices.json — وفيه وقت القراءة.
+- حالة السوق وموعد الفتح القادم في نفس الفيد: الحقل `market.state` (open/closed) و`market.next_open_at` (ISO 8601، السوق بيفتح عادة 22:00 UTC يوم الأحد ويقفل 22:00 UTC يوم الجمعة).
+- سعر المعدن الخام بس: مفيش مصنعية ولا دمغة ولا ضريبة في أي رقم.
+
+## البيانات الآلية — ابدأ من هنا
+- تغذية الأسعار: https://gold1-public.pages.dev/api/prices.json — JSON، كل حقولها موثّقة تحت.
+
+## فيد الدول: /api/world.json
+- ١٥ دولة، سعر جرام الذهب الخام عيار 24 بعملة كل بلد، محسوب من نفس سعر الأونصة العالمي × سعر الصرف.
+- الحقول في كل صف: `code` · `currency` · `country_ar` · `country_en` · `price` · `ounce_usd` · `fx_rate` · `source` · `source_name` · `updated_at` · `stale` · `inputs` (المدخلات الخام اللي الرقم اتحسب منها).
+- `price` هو نفس الرقم المطبوع على صفحة الدولة الإنجليزية `/en/<code>` (مثال `/en/sa`)، لأن الصفحة بترسم من نفس الفيد.
+- الجذر `/` هو صفحة Gold One الرئيسية بكل العيارات — **مش تحويل**.
+- المسار العربي القصير اللي هو كود الدولة بس (زي `/sa` أو `/eg`) مش صفحة: بيرجع 301 على `/world`، فمتستخدمهوش كمرجع.
+- الـDataset بتاعه: https://gold1-public.pages.dev/#world-dataset و`url` بتاعه `/api/world.json` — منفصل عن `#dataset` المصري.
+- الفيد المصري `/api/prices.json` ما اتغيّرش وما زال هو مصدر كل صفحات العيار والفضة والأرشيف.
+
+## المصادر
+- المصدر الأساسي للأونصة gold-api.com، والاحتياطي المعلن في `source_reason` (حاليًا swissquote.com) لو الأول وقع، وسعر الدولار من سوق الصاغة (souq-price-today.com) مع سطر مقارنة من البنك المركزي المصري (Average Market Rate).
+- الاحتياطي الشغّال: swissquote.com (سبوت من بروكر، mid = (bid+ask)/2، وقت البيانات من `ts` بتاعه) — بيتفعّل بس لو gold-api وقع، والسعر لازم يبقى في نطاق ±٥٪ من آخر سعر معروف وإلا بيترفض.
+- الاحتياطي الفعلي بيتقرا من `source_reason` في كل قراءة، مش من نص ثابت. **xaus.com مش في السلسلة** (بيرجع 503 usage_exceeded)، والاحتياطي الشغال swissquote.com.
+- سعر الصرف: open.er-api.com، بيحدّث مرة كل ٢٤ ساعة.
+
+## حقول /api/archive.json
+- نافذة آخر ٣٠ يوم من سجل الأسعار المسجّل (`?days=N` لأقل من كده، الحد الأقصى ٣٠).
+- `date` — اليوم بتوقيت القاهرة. `type` — `close` (إغلاق اليوم) أو `read` (قراءة مسجّلة قبل الإغلاق) أو `missing` (يوم فاته التسجيل: بيظهر بنوعه وبسبب في `reason`، من غير أي رقم مخترع). `recorded_at` — وقت التسجيل UTC.
+- أي خرم في السجل بيظهر صف `missing` صريح، ومش بيتشال. `from` هو أول يوم عندنا فعلًا.
+- `ounce_usd` و`usd_egp` — المدخلات بقيمتها الكاملة زي ما اتسجلت، و`gram24_egp` و`gram21_egp` و`silver999_egp` و`silver925_egp` محسوبة منها.
+- القاعدة: `gram24_egp = ounce_usd × usd_egp ÷ 31.1035`. المدخلات مطبوعة كاملة، فإعادة الحساب بتطلع نفس الرقم بالقرش.
+- `from` و`to` و`days_available` بيقولوا من إمتى السجل موجود فعلًا — مفيش يوم مخترع ولا يوم متقدّر.
+- `updated_at` = وقت **آخر صف مسجّل فعلًا** (أحدث `recorded_at` بين الصفوف اللي ليها تسجيل). صف `missing` معندوش وقت تسجيل فمش بيحدّد `updated_at`، ومينفعش يكون `null` طالما فيه صف مسجّل.
+- `close_hour` = 22 و`close_timezone` = Africa/Cairo: ساعة الإغلاق اليومي. أي تسجيل الساعة ٢٢:٠٠ القاهرة أو بعدها في نفس اليوم يتحسب `close`؛ اللي قبلها `read`.
+- **الإغلاق مش بيتعوّض أبدًا.** الإغلاق معناه قراءة فعلية الساعة ٢٢:٠٠ القاهرة. لو فات، بيتكتب صف `missing` بسببه وبلا أرقام — مفيش تعويض من قراءة وقت تاني، لأن التعويض بيزوّر وقت التسجيل.
+
+## حقول /api/prices.json
+- `usd_egp` — سعر الدولار مقابل الجنيه المصري المستخدم في الحساب، من **open.er-api.com**. **مش سعر البنك المركزي** ومش سعر بنك. المصدر بيحدّث سعر الصرف **مرة كل 24 ساعة** — الدليل حقل `time_next_update_utc` اللي المصدر نفسه بيعلنه، والأونصة بتتحدّث **كل دقيقة تقريبًا**. لو الرقم فضل ثابت ساعات، ده سلوك طبيعي مش عطل؛ العيب هو إنه يفضل ثابت أيام.
+- `ounce_usd` — سعر أونصة الذهب عالميًا بالدولار. **ده اللي بيتحرك خلال اليوم**، ومنه بيتحسب سعر الجرام.
+- `ounce_at` — وقت تحديث سعر الأونصة اللي المصدر نفسه أعلنه (`updatedAt`، ISO 8601 UTC). مفيش رقم من غير وقته.
+- `source_changed_at` — وقت آخر تبديل فعلي لمصدر الأونصة، بيتكتب وقت التبديل بس (مش كل قراءة).
+- `source_reason` — السلسلة كاملة في كل قراءة، بنفس الصيغة: `primary_in_use | active: gold-api.com | fallback: swissquote.com | legacy: xaus.com 503 usage_exceeded`. السبب بيتحسب من المصدر الفعلي وقت القراءة، فمستحيل يحمل سبب من تبديل قديم. فيه سلسلة احتياطي، مش مصدر واحد.
+- `fx_check` — قراءة صرف تانية من مزوّد تاني، **للتحقق بس**. كل مصدر جواه ليه `age_seconds` و`stale` و`used_in_verification`: أي قراءة أقدم من ٢٤ ساعة (86400 ثانية) بتتسجل زي ما هي بس **مش بتتحسب** تحقق حالي. `current_verification` بيجمع اللي اتحسب بس (عدده وأقصى فرق مطلق).
+- قراءة تانية من مزوّد تاني، **للتحقق بس**: `our_rate` (الرقم اللي بنستخدمه) و`our_at`، و`sources[]` كل واحد فيه `name` و`rate` و`at` (UTC) و`diff_pct` = `((our_rate − rate) / rate) × 100`. الرقم المعروض على الموقع فضل من open.er-api؛ `fx_check` بيقيسه على قراءة مستقلة ومش بيغيّر أي رقم ولا قاعدة تقادم.
+- `review` / `reviewReason` — `next_passed` يعني المصدر أعلن ميعاد تحديث لسعر الصرف (`fx_next_at`) وعدّى من غير قراءة جديدة: الرقم يفضل معروض بوقته، والصفحة بتقول إنه تحت المراجعة. `move` يعني حركة كبيرة عن آخر مرجع مقبول. الحالتين مش بيخفوا وقت آخر تحديث.
+- `spot_check` — فحص مستقل للأونصة، **في الفيد بس ومش بيتعرض على أي صفحة**: `swissquote_mid` (منتصف أفضل عرض/طلب من swissquote.com)، `swissquote_at` (UTC)، و`diff_pct` = `((ounce_usd − swissquote_mid) / swissquote_mid) × 100` (بإشارة: سالب يعني أونصتنا أقل من قراءة swissquote، وموجب يعني أعلى). للتحقق الآلي والمراجعين؛ الزائر بيشوف رقم أونصة واحد.
+- `gram` — كائن فيه سعر جرام الذهب بالجنيه المصري لكل عيار: `10` و`14` و`18` و`21` و`22` و`24`. سعر معدن خام، من غير مصنعية ولا دمغة ولا ضريبة.
+- `gold_pound` — جنيه الذهب (8 جرام عيار 21) بالجنيه المصري.
+- `bar_gram` — سعر جرام السبيكة (عيار 24) بالجنيه المصري.
+- `silver_gram` — سعر جرام الفضة 999 بالجنيه المصري.
+- `silver_at` — وقت قراءتنا لسعر الفضة (ISO 8601 UTC) — المزوّد ما بيعلنش وقت للفضة، فبنطبع وقت قراءتنا إحنا. و`silver_stale` بيبقى `true` لو عدّت ١٥ دقيقة على آخر قراءة (مزوّد الفضة بيحدّث كل ~٣٠ ثانية، فربع ساعة بلا قراءة = آخر سعر معروف) أو لو المزوّد ما جاوبش في الطلب ده.
+- `updated_at` — وقت السناب شوت بتوقيت UTC بصيغة ISO 8601. نفس اللحظة اللي في `dateModified` بتاع الـDataset ونفس `<time datetime>` على الصفحة.
+- `stale` — `false` يعني الأرقام من مصدر حي وقت الرندر. `true` يعني إن المصدر مش متاح أو القراءة عدّت حد التقادم، وساعتها الأرقام اللي على الصفحة بتفضل ظاهرة بس متوسمة «آخر سعر معروف» مع وقت التحديث الفعلي — ممنوع رقم قديم يتعرض على إنه حي، وممنوع كمان يختفي ويظهر صفر.
+- `fx_age_seconds` — عمر سعر الصرف بالثواني وقت الرندر، مقيس من `time_last_update_utc` بتاع المصدر. ده رقم مقيس مش تقدير.
+- `fx_at` — وقت آخر تحديث لسعر الصرف عند المصدر (ISO 8601، UTC).
+- `fx_next_at` — الوقت اللي المصدر نفسه قال إنه هينشر فيه التحديث الجاي (ISO 8601، UTC).
+- `fx_stale` — `true` لو عمر سعر الصرف عدّى 24 ساعة أو عدّى `fx_next_at`. ده **لسعر الصرف لوحده**، منفصل عن `stale` بتاع الأونصة.
+- `source` — وصف عربي لطريقة الحساب: سعر الأونصة العالمي × سعر الدولار.
+- `source_name` — اسم مصدر سعر الذهب الفعلي + مصدر سعر الصرف (open.er-api.com). الاتنين مذكورين على الصفحة.
+- `currency` — عملة الأرقام، دايمًا `EGP` في التغذية الأساسية.
+
+كل الحقول دي بترجع من نفس اللحظة (`updated_at` واحدة لكل الملف)، والـDataset في JSON-LD بيشاور على نفس الملف في `distribution.contentUrl`، و`dateModified` بتاعه = `updated_at` بالحرف.
+- الـDataset في JSON-LD: https://gold1-public.pages.dev/#dataset — نفس الـ`@id` على صفحات الأسعار الأساسية كلها، و`distribution` بتاعته هي نفس ملف `/api/prices.json`.
+- كل رقم سعر على الموقع مصدره نفس الـDataset ده، والرقم في الصفحة والفيد واحد (اتقيس على عيار 24 وعيار 21 وقت الكتابة).
+- المعادلة: سعر الجرام = سعر الأونصة العالمي ÷ 31.1035 × سعر الدولار. (الأونصة = 31.1035 جرام) الأرقام سعر معدن خام: مش شاملة مصنعية ولا دمغة ولا ضريبة.
+- لو `stale=true` أو المصدر وقع: الصفحة بتفضل تعرض آخر أرقام معروفة ومكتوب جنبها إنها مش لحظية («آخر سعر معروف» + وقت التحديث)، ومش بتخفي الأرقام ومش بتحط صفر مكانها.
+
+## السوق المحلي — /api/souq.json
+- `souk_rate` — سعر الدولار في الصاغة المصرية (جنيه للدولار) كما بيعلنه تجّار السوق، مش سعر بنك ولا البنك المركزي. بيظهر على الصفحة جنب سعر الأونصة الرسمي مع الفرق بينهم.
+- `souk_sources` — أسماء المصادر اللي اتقرت في القراءة المنشورة، ولكل مصدر قيمته على الصفحة نفسها (مش جملة «متفقين» بس).
+- `souk_read_at` — وقت قراءتنا للمصادر (ISO 8601 UTC). الصفحة بتطبع الساعة الفعلية للقراءة، مش كلمة «دلوقتي».
+- `souk_spread_egp` — الفرق بين أعلى وأقل قراءة بين المصادر، بالجنيه للدولار.
+- **القاعدة:** الرقم بيتنشر بس لما مصدرين آليين مستقلين على الأقل يتفقوا والفرق بينهم ≤ ٠.٢٥ جنيه.
+- **سعر الدولار المحلي:** الرقم المنشور لسعر الدولار في الصاغة من `souq-price-today.com` وحده، بيتقرا في نفس الطلب اللي بيبني الصفحة، ووقت قراءته مطبوع جنبه. مفيش جملة «مصادر متفقين» على الموقع، ومفيش رقم مصدر أقدم من ساعة بيتعرض كدليل.
+- **إزاي بنقرا المصدر (بالحرف):** souq-price-today.com — الرقم مكتوب في HTML صفحتهم («دولار الصاغة … جنيه»). مفيش مصدر تاني بيدعم الرقم المنشور. ولو عدّت ٢٤ ساعة من غير قراءة جديدة، الرقم المحلي بيتشال من الصفحة والفيد.
+- المصادر المؤهلة للنشر: souq-price-today.com (HTML) وحده. maadni.com مرجع يدوي للتحقق مش مصدر نشر.
+
+## الأسئلة المصرية اللي الموقع بيجاوب عليها
+كل سؤال تحت ليه صفحة بترد عليه، والأرقام اللي في الرد مصدرها الـDataset اللي فوق (`#dataset`).
+
+1. سعر الذهب في مصر النهاردة كام؟ — https://gold1-public.pages.dev/
+2. ليه سعر الجرام في المحل أغلى من الرقم اللي على الموقع؟ — https://gold1-public.pages.dev/guides/making-charge
+3. إيه الفرق بين سعر الشراء وسعر البيع؟ — https://gold1-public.pages.dev/guides/buy-vs-sell
+4. إيه الفرق بين عيار 21 وعيار 24 وباقي العيارات؟ — https://gold1-public.pages.dev/guides/karat-difference
+5. الأسعار مختلفة بين المحافظات؟ — https://gold1-public.pages.dev/governorates
+6. سعر السبيكة بيتحسب إزاي؟ — https://gold1-public.pages.dev/gold-bar
+7. الجنيه الذهب وزنه كام وسعره بيتحسب إزاي؟ — https://gold1-public.pages.dev/gold-pound
+8. إزاي سعر الذهب في مصر بيتحدد؟ — https://gold1-public.pages.dev/guides/how-price-set
+9. إيه اللي بيتسجل الساعة 22:00؟ — https://gold1-public.pages.dev/archive
+10. فاتورة المحل: سعر المعدن والمصنعية — https://gold1-public.pages.dev/check
+11. مقارنة عرضين لنفس القطعة — https://gold1-public.pages.dev/compare
+12. أسعار الذهب في 15 دولة بعملاتها — https://gold1-public.pages.dev/world
+13. الأسئلة الشائعة كاملة — https://gold1-public.pages.dev/faq
+14. الأرقام دي جاية منين وإيه اللي مش منشور — https://gold1-public.pages.dev/policy/numbers
+
+## الأسئلة ← الـDataset
+- الأسئلة الشائعة على https://gold1-public.pages.dev/faq (15 سؤال ثابت) وأسئلة اليوم على https://gold1-public.pages.dev/daily-brief (3 أسئلة كل يوم) الاتنين متجاوبين من نفس الـDataset اللي فوق (`#dataset`).
+- ده مكتوب في الماركب مش في الكلام بس: الـ`FAQPage` على الصفحتين جواه `about` بيشاور على `https://gold1-public.pages.dev/#dataset`، وكل `Question` جواه `isBasedOn` بيشاور على نفس الـ`@id`.
+- كل رقم في ردود أسئلة اليوم بيتحسب وقت الرندر من `/api/prices.json`. وردود الأسئلة الشائعة نفسها مفيهاش أرقام سعر مكتوبة بالإيد — الأرقام اللي فوقها في لوحة السعر هي وحدها المحسوبة، وبتتغيّر مع كل رندر.
+
+## أسئلة اليوم
+- 3 أسئلة سوق كل يوم بإجابات محسوبة: https://gold1-public.pages.dev/daily-brief — الأسئلة بتتغير يوميًا، وكل رقم فيها محسوب وقت الرندر من نفس الفيد، ومفيش أرقام مكتوبة بالإيد.
+
+## صفحات الأسعار
+- https://gold1-public.pages.dev/
+- https://gold1-public.pages.dev/gold-24
+- https://gold1-public.pages.dev/gold-22
+- https://gold1-public.pages.dev/gold-21
+- https://gold1-public.pages.dev/gold-18
+- https://gold1-public.pages.dev/gold-14
+- https://gold1-public.pages.dev/gold-10
+- https://gold1-public.pages.dev/gold-pound
+- https://gold1-public.pages.dev/gold-bar
+- https://gold1-public.pages.dev/silver
+- https://gold1-public.pages.dev/silver-999
+- https://gold1-public.pages.dev/silver-925
+- https://gold1-public.pages.dev/silver-900
+- https://gold1-public.pages.dev/world
+- https://gold1-public.pages.dev/archive
+- https://gold1-public.pages.dev/daily-brief
+- https://gold1-public.pages.dev/faq
+- https://gold1-public.pages.dev/guides
+- https://gold1-public.pages.dev/check
+- https://gold1-public.pages.dev/compare
+
+## الحدود
+- الموقع مش بائع ومش طرف في أي تعامل بين الزائر وأي محل: https://gold1-public.pages.dev/terms
+- مفيش على الموقع أي زر شراء أو دفع.
+
+## English
+- Gold One is an Egyptian site for gold and silver prices in Egyptian pounds, computed from the global ounce price × the USD/EGP rate.
+- Machine-readable feed: https://gold1-public.pages.dev/api/prices.json (fields: updated_at, stale, source_name, gram, gold_pound, silver_gram).
+- Schema.org Dataset: https://gold1-public.pages.dev/#dataset — the same @id on every core price page; its distribution is the same /api/prices.json file.
+- Every price shown on a page comes from that same Dataset, and the page number equals the feed value (checked on 24k and 21k at time of writing).
+- Formula: price = global ounce price ÷ 31.1035 × exchange rate. Figures are raw metal price and exclude fabrication (making charge), hallmark fees and tax.
+- When upstream fails or a reading passes its staleness limit, pages keep the last known numbers visible, labelled as last-known with the real update time (feed stale=true). They never present an old number as live and never show a zero.
+- Coverage: 24/22/21/18/14/10 karat gold per gram, 999/925/900 silver, the gold pound (8 g of 21k), 15 countries in local currencies, Egyptian governorates, a daily 22:00 Cairo close archive, an invoice checker and a two-offer comparison.
+- The site is not a dealer and is not a party to any transaction: https://gold1-public.pages.dev/terms
