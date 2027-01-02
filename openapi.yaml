@@ -1,0 +1,105 @@
+openapi: 3.0.3
+info:
+  title: Gold One — Egypt Gold & Silver Prices
+  version: 1.0.0
+  summary: Live Egyptian gold and silver prices in EGP, with source and update time on every figure.
+  description: |
+    Free, read-only JSON feed of Egyptian gold and silver prices.
+
+    Every number carries the source it was read from and when. The feed states its own
+    freshness (`stale`, `updated_at`, `as_of`) so a client never shows a figure as current
+    when the source has not moved.
+
+    Basis: the global ounce price multiplied by the goldsmiths (souk) dollar rate, raw metal,
+    excluding making charge, stamp and tax. Prices are informational, not financial advice.
+  contact:
+    name: Gold One
+    url: https://gold1-public.pages.dev
+  license:
+    name: Free to use with attribution
+    url: https://gold1-public.pages.dev/gold-21
+servers:
+  - url: https://gold1-public.pages.dev
+    description: Production
+paths:
+  /api/prices.json:
+    get:
+      operationId: getPrices
+      summary: Current Egyptian gold and silver prices
+      description: Returns the latest computed prices for all karats, the gold pound, bullion gram, silver purities, the ounce price and the EGP/USD rate used.
+      responses:
+        "200":
+          description: Current price snapshot
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PriceSnapshot"
+components:
+  schemas:
+    PriceSnapshot:
+      type: object
+      required: [updated_at, currency, gram, gold_pound, ounce_usd, usd_egp, stale]
+      properties:
+        updated_at:
+          type: string
+          format: date-time
+          description: When this payload was generated (UTC).
+        as_of:
+          type: string
+          format: date-time
+        values_changed_at:
+          type: string
+          format: date-time
+          description: When any price last actually changed, as opposed to when the payload was rebuilt.
+        currency:
+          type: string
+          example: EGP
+        stale:
+          type: boolean
+          description: True when the underlying sources are older than their freshness window.
+        source:
+          type: string
+          description: How the price is computed.
+        source_name:
+          type: string
+          description: The named upstream sources.
+        ounce_usd:
+          type: number
+          example: 3577.63
+          description: Global gold ounce price in USD.
+        usd_egp:
+          type: number
+          example: 55.75
+          description: Goldsmiths (souk) dollar rate used for the conversion.
+        fx_source:
+          type: string
+        gram:
+          type: object
+          description: Price of one gram in EGP, keyed by karat.
+          properties:
+            "24": { type: number }
+            "22": { type: number }
+            "21": { type: number }
+            "18": { type: number }
+            "14": { type: number }
+            "10": { type: number }
+        gold_pound:
+          type: number
+          description: Gold pound (جنيه ذهب) price in EGP.
+        bar_gram:
+          type: number
+          description: Bullion gram price in EGP.
+        silver_gram_999:
+          type: number
+        silver_gram_925:
+          type: number
+        silver_gram_900:
+          type: number
+        silver_gram_800:
+          type: number
+        silver_stale:
+          type: boolean
+        snapshot_id:
+          type: string
+          description: Identifier of this snapshot; changes when the values change.
+      additionalProperties: true
